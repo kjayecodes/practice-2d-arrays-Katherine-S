@@ -1,0 +1,24 @@
+//Challenge 1: Student Scores
+let allScores = [
+    [78, 85, 90],
+    [88, 92, 79],
+    [95, 89, 84]    
+] // 2D array representing scores of students in different subjects
+
+//Challenge 2: Seating Grid
+let theatreSeating = [
+    ['A1', 'A2', 'A3', 'A4'],
+    ['B1', 'B2', 'B3', 'B4'],
+    ['C1', 'C2', 'C3', 'C4']
+] // 2D array representing a seating arrangement in a classroom
+
+//Challenge 3: Contact List
+let contactList = [
+    ['Tiffany', '555-1234', 'tiffany@gmail.com'],
+    ['Molly', '555-8765', 'molly@gmail.com']
+]
+
+
+console.log(allScores);
+console.log(theatreSeating);
+console.log(contactList); 
